@@ -28,4 +28,4 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic src/main.cpp -o todo
 
 ## Storage
 
-Tasks are stored locally in `tasks.txt`. This file is excluded from Git so personal task data is not committed.
+Tasks are stored locally in `tasks.txt`
